@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | College Life Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <div class="page">
+    <header>
+  <div class="brand">COLLEGE LIFE HUB</div>
+  <nav>
+    <a href="index.html" class="">Home</a>
+    <a href="clubs.html" class="">Clubs</a>
+    <a href="events.html" class="">Events</a>
+    <a href="resources.html" class="">Resources</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <button id="themeButton">Dark mode</button>
+</header>
+    <section class="page-title"><p class="eyebrow">WE WOULD LIKE TO HEAR FROM YOU</p><h1>Contact Us</h1><p>Send a message using the form below.</p></section>
+<main>
+  <h2>Send a message</h2>
+  <form id="contactForm" class="contact-form">
+    <label for="name">Full name</label><input type="text" id="name" placeholder="Enter your name">
+    <label for="email">Email address</label><input type="email" id="email" placeholder="Enter your email">
+    <label for="interest">Club of interest</label>
+    <select id="interest"><option value="">Select a club</option><option>CSI</option><option>ACM</option><option>PULSE</option><option>ADVAITA</option><option>RIVAAZ</option><option>BU Gamers</option><option>Other</option></select>
+    <label for="message">Your message</label><textarea id="message" rows="5" maxlength="300" placeholder="Write your message..."></textarea>
+    <p id="counter" class="counter">0 / 300 characters</p>
+    <div class="form-buttons"><button type="submit" class="button">Submit</button><button type="reset" class="button secondary">Clear form</button></div>
+  </form>
+  <p id="formError" class="error hidden"></p><p id="formSuccess" class="success hidden"></p>
+  <p class="note">This is a demonstration form. It shows a confirmation message but does not send an email.</p>
+</main>
+    <footer>
+  <p>© 2026 COLLEGE LIFE HUB · A STUDENT PROJECT</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+  </div>
+</body>
+</html>
